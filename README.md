@@ -6,6 +6,16 @@
 **GitHub Public Profile: <https://github.com/BillSousa>** \
 **Online Resume: <https://bill-sousa-resume.readthedocs.io/en/latest/>**
 
+1. [*Summary*](#summary)
+2. [*General Computer Skills*](#general-computer-skills)
+3. [*Python Programming Skills*](#python-programming-skills)
+4. [*Projects*](#projects)
+5. [*Analytics Experience*](#analytics-experience)
+6. [*Other Skills (Engineering, Lean / Six Sigma, Metal Finishing)*](#other-skills-engineering-lean--six-sigma-metal-finishing)
+7. [*Other Professional Experience*](#other-professional-experience)
+8. [*Certifications*](#certifications)
+9. [*Education*](#education)
+
 #### Summary
 **FORMER CHEMICAL / MANUFACTURING ENGINEER NOW DATA ANALYST / PYTHON DEVELOPER**
 - Data analyst, Python developer, and open-source maintainer with experience building scalable, interoperable data analytics tools

@@ -17,6 +17,7 @@ release = '0.0'
 extensions = [
     'myst_parser'
 ]
+myst_heading_anchors = 4
 
 source_suffix = {'.md': 'markdown'}
 templates_path = ['_templates']
@@ -28,7 +29,7 @@ html_theme = 'sphinx_book_theme'
 html_theme_options = {
     "repository_url": "https://github.com/BillSousa/bill_sousa_resume",
     "use_repository_button": True,   # adds a GitHub link button
-    "use_download_button": True,    # hide “download this page” if you don’t need it
+    "use_download_button": True,     # hide “download this page” if you don’t need it
     "use_fullscreen_button": True,   # toggle sidebar fullscreen
     "logo_only": False,              # show site name next to logo if you add one
     "single_page": True,             # collapses left TOC sidebar
