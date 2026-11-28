@@ -16,7 +16,7 @@
 8. [*Certifications*](#certifications)
 9. [*Education*](#education)
 
-#### Summary ([*Back to top*](#william-k-sousa-jr-bill))
+#### Summary
 **FORMER CHEMICAL / MANUFACTURING ENGINEER NOW DATA ANALYST / PYTHON DEVELOPER**
 - Data analyst, Python developer, and open-source maintainer with experience building scalable, interoperable data analytics tools
 - Creator of [pybear](https://pypi.org/project/pybear/), an open-source Python data analytics library built on scikit-learn conventions
@@ -26,7 +26,9 @@
 - Chemical Engineer / MBA with 15+ years’ progressive experience in intensive lean manufacturing environments
 - 10+ years’ experience in roles supporting the manufacture of electrical connectors for consumer electronics
 
-#### General Computer Skills ([*Back to top*](#william-k-sousa-jr-bill))
+([*Back to top*](#william-k-sousa-jr-bill))
+
+#### General Computer Skills
 | **Proficient / Expert**                                                           |                                                                        |       |
 |-----------------------------------------------------------------------------------|------------------------------------------------------------------------|-------|
 | Windows 95 - Windows 11 operating systems                                         | Expert Excel (VBA, Solver, PowerPivot)                                 | MySQL / Workbench |
@@ -36,37 +38,9 @@
 | **Some Exposure**                                                                 |                                                                        |        |
 | Databricks                                                                        | Power BI Desktop / Service                                             | Base SAS / Studio |
 
-[//]: # (<table>)
-[//]: # (  <tr>)
-[//]: # (    <th colspan="3" style="text-align: left;">Proficient / Expert</th>)
-[//]: # (  </tr>)
-[//]: # (  <tr>)
-[//]: # (    <td>• Windows and Linux Operating Systems</td>)
-[//]: # (    <td>• Excel &#40;VBA, Solver, PowerPivot&#41;</td>)
-[//]: # (    <td>• Minitab</td>)
-[//]: # (  </tr>)
-[//]: # (  <tr>)
-[//]: # (    <td>• MySQL, SQL Server</td>)
-[//]: # (    <td>• Word / PowerPoint / Project / Access</td>)
-[//]: # (    <td>• SAP-PP</td>)
-[//]: # (  </tr>)
-[//]: # (  <tr>)
-[//]: # (    <td colspan="3" style="text-align: left;">• Tableau Desktop / Server - For examples visit my <a href="https://public.tableau.com/profile/wksjr99#!/"> Tableau profile</a></td>)
-[//]: # (  </tr>)
-[//]: # (  <tr>)
-[//]: # (    <td colspan="3" style="text-align: left;">• Check out my badges on <a href="https://www.hackerrank.com/profile/WKSJR99">HackerRank</a></td>)
-[//]: # (  </tr>)
-[//]: # (  <tr>)
-[//]: # (    <th colspan="3" style="text-align: left;">Some Exposure</th>)
-[//]: # (  </tr>)
-[//]: # (  <tr>)
-[//]: # (    <td>• Base SAS</td>)
-[//]: # (    <td>• Power BI Desktop / Service</td>)
-[//]: # (    <td>• Julia</td>)
-[//]: # (  </tr>)
-[//]: # (</table>)
+([*Back to top*](#william-k-sousa-jr-bill))
 
-#### Python Programming Skills ([*Back to top*](#william-k-sousa-jr-bill))
+#### Python Programming Skills
 **Libraries & Frameworks**: numpy, pandas, scipy, polars, joblib, scikit, pytorch, matplotlib and dozens more. Ask.\
 **IDEs**: PyCharm, VS Code, Jupyter Notebook, Google Colab\
 **AI Assisted Coding**: Claude Code / Aider\
@@ -75,7 +49,9 @@
 **CI/CD**: GitHub Actions\
 **Documentation**: Sphinx, Markdown, reStructuredText, numpydoc, Read the Docs
 
-#### Projects ([*Back to top*](#william-k-sousa-jr-bill))
+([*Back to top*](#william-k-sousa-jr-bill))
+
+#### Projects
 **PYTHON ANALYTICS DEVELOPMENT AND PUBLISHING (WITHOUT AI ASSIST)**\
 [**pybear**](https://pypi.org/project/pybear/): a full-featured Python data analytics utilities library for data preprocessing,
 model selection, and text analytics using the scikit-learn API, optimized for real-world data\
@@ -122,7 +98,9 @@ navigate to your desired save location on your computer, and select "Save". Doub
 **TIME SERIES ANALYTICS (ARDL / ARIMA)** \
 Developed an Excel / VBA program for performing automated linear and non-linear autoregressive distributed lag analyses (ARDL, independent variables are progressed through a series of time shifts) on a pool of 130+ economic data series, their derivatives, and interactions to build predictive models for GDP, CPI, and the S&P500, among others.
 
-#### Analytics Experience ([*Back to top*](#william-k-sousa-jr-bill))
+([*Back to top*](#william-k-sousa-jr-bill))
+
+#### Analytics Experience
 **PROFESSIONAL DEVELOPMENT SABBATICAL, 2015 – Present**
 
 | Added or expanded competency in        | |                                                          |
@@ -132,7 +110,9 @@ Developed an Excel / VBA program for performing automated linear and non-linear 
 | Tableau Desktop / Server | Support Vector Machines (scikit) | Decision Trees (scikit, xgboost, lightgbm) |
 | Linux | Base SAS | Supervised Neural Networks (scikit, tensorflow, pytorch) |
 
-#### Other Skills (Engineering, Lean / Six Sigma, Metal Finishing) ([*Back to top*](#william-k-sousa-jr-bill))
+([*Back to top*](#william-k-sousa-jr-bill))
+
+#### Other Skills (Engineering, Lean / Six Sigma, Metal Finishing)
 **Lean / Six Sigma Skills:**\
 Lean / six sigma green belt, multiple linear & logistic regression, statistical process control (SPC), Pareto / histogram analysis, normality testing, root cause analysis, hypothesis testing, design of experiment (DOE), 5S, FMEA, kaizen, kanban, C&E matrix, DMAIC, gage R&R, preventative maintenance, mistake proofing, value stream mapping, critical spares, standard work, RPN, 5Y, cellular manufacturing, one piece flow, ISO900X
 
@@ -149,7 +129,9 @@ Chemistries: bright and matte nickel (sulfamate, Watts), high and low ammonia pa
 Substrates: copper and iron alloys\
 Products: consumer electronics, consumer / enterprise data and communications devices, industrial connectors
 
-#### Other Professional Experience ([*Back to top*](#william-k-sousa-jr-bill))
+([*Back to top*](#william-k-sousa-jr-bill))
+
+#### Other Professional Experience
 **[TE CONNECTIVITY](<https://www.te.com/en/about-te/our-company.html>) (TYCO ELECTRONICS / TYCO INTERNATIONAL), 2005 – 2015**\
 *A multi-billion dollar company that manufactures products that connect the flow of power and data for the consumer electronics, automotive, aerospace, and communications industries.*\
 **Manufacturing Development Engineer, Middletown, PA,  2013 – 2015**\
@@ -221,7 +203,9 @@ Instructed, supervised, and assisted all activity associated with subscale fuel-
 **Engineer / Scientist I**\
 Authored text and prepared data in environmental remediation reports for specific sites, describing site classification, soil and groundwater sampling, analytical results, cleanup criteria, and corrective measures. Participated in follow-up groundwater sampling.
 
-#### Certifications ([*Back to top*](#william-k-sousa-jr-bill))
+([*Back to top*](#william-k-sousa-jr-bill))
+
+#### Certifications
 - [**Building with the Claude API**](https://verify.skilljar.com/c/7t33zwd3zmm5), Anthropic, 05/2026
 - [**Introduction to Agent Skills**](https://verify.skilljar.com/c/r3zohnsuxee2), Anthropic, 05/2026
 - [**Introduction to Model Context Protocol**](https://verify.skilljar.com/c/iny5348zsvo9), Anthropic, 05/2026
@@ -233,7 +217,9 @@ Authored text and prepared data in environmental remediation reports for specifi
 - [**Containers & Kubernetes Essentials**](https://www.credly.com/badges/7c893c46-f24b-4780-8422-21df245ce414), IBM Training, 11/2021
 - [**SAS Programming 1: Essentials**](https://www.credly.com/badges/a5c8466b-c451-437d-bc61-f3059f8e50dd), SAS e-Learning, 02/2021
 
-#### Education ([*Back to top*](#william-k-sousa-jr-bill))
+([*Back to top*](#william-k-sousa-jr-bill))
+
+#### Education
 **Bachelor of Science, Chemical Engineering, with Distinction**\
 [The University of Rhode Island](<https://web.uri.edu/cheme/>), 1999\
 Cumulative GPA: 3.49 of 4.00\
@@ -243,3 +229,5 @@ Honors: Cum Laude, Nelson C. White Dean’s Award for performance
 [The University of Rhode Island](<https://web.uri.edu/business/>), 2003\
 Cumulative GPA: 3.59 of 4.00\
 Honors: Magna Cum Laude
+
+([*Back to top*](#william-k-sousa-jr-bill))
